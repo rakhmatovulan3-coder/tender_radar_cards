@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Получать свои госзакупки — Тендер Радар</title><meta name="description" content="Бесплатная подписка: выберите отрасль, область и сумму — пришлём подходящие госзакупки Кыргызстана на почту или в Telegram.">
+<meta property="og:title" content="Получать свои госзакупки — Тендер Радар"><meta property="og:description" content="Бесплатная подписка: выберите отрасль, область и сумму — пришлём подходящие госзакупки Кыргызстана на почту или в Telegram.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Unbounded:wght@700&display=swap" rel="stylesheet">
+<style>
+*,button,input,select{font-family:var(--ff)}:root{--ff:Manrope,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--bg:#0C1A2B;--panel:#13263D;--line:#22405F;--line2:#2E5276;--text:#F3F6FA;--muted:#A9B8CA;--soft:#C9D4E2;--green:#34E0A1;--amber:#FFB547}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-size:17px;line-height:1.55}
+a{color:var(--green)}.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header{padding:28px 0 8px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.logo{font:700 20px Unbounded,var(--ff);letter-spacing:.5px;display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text)}
+.logo i{width:34px;height:34px;border:3px solid var(--green);border-radius:50%;display:inline-block;position:relative}
+.logo i:after{content:"";position:absolute;inset:7px;border:3px solid var(--green);border-radius:50%}
+.btn{padding:12px 22px;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid var(--green);display:inline-block;cursor:pointer;font-size:17px}
+.btn.tg{background:var(--green);color:var(--bg)}.btn.ol{color:var(--green);background:none}
+h1{font:700 clamp(26px,5vw,42px)/1.15 Unbounded,var(--ff);margin:30px 0 10px}h1 em{color:var(--green);font-style:normal}
+.lead{color:var(--soft);font-size:18px}
+fieldset{border:1px solid var(--line);background:var(--panel);border-radius:22px;padding:18px 20px 20px;margin:18px 0}
+legend{font:700 17px Unbounded,var(--ff);padding:0 8px}.hint{color:var(--muted);font-size:14px;margin:4px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.ch input{position:absolute;opacity:0}
+.ch span{display:inline-block;padding:8px 14px;border:1px solid var(--line2);border-radius:999px;color:var(--soft);cursor:pointer;font-size:15px;user-select:none}
+.ch input:checked+span{background:var(--green);color:var(--bg);border-color:var(--green);font-weight:800}
+.ch input:focus-visible+span{outline:2px solid var(--amber)}
+select,input[type=email],input[type=text]{width:100%;background:var(--bg);color:var(--text);border:1px solid var(--line2);border-radius:14px;padding:12px 14px;font-size:16px}
+.way{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}.hp{position:absolute;left:-5000px}
+#msg{margin:18px 0;padding:16px 18px;border-radius:16px;display:none}#msg.ok{display:block;background:#0f3a3a;border:1px solid var(--green)}
+#msg.err{display:block;background:#3a1f1f;border:1px solid #ff7a7a}
+.note{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:34px;padding:22px 0 50px}
+</style></head><body><div class="wrap">
+<header><a class="logo" href="./"><i></i>ТЕНДЕР РАДАР</a><a class="btn ol" href="./">← Все закупки</a></header>
+<h1>Получайте <em>свои</em> закупки</h1>
+<p class="lead">Отметьте, что вы поставляете и где работаете. Как только на портале появится подходящая закупка — пришлём её вам. Бесплатно, отписаться можно в любой момент.</p>
+<form id="f" novalidate>
+<fieldset><legend>Отрасли</legend><p class="hint">Можно несколько. Ничего не выбрано — все отрасли.</p><div class="chips"><label class="ch"><input type="checkbox" name="s" value="Проектирование"><span>Проектирование</span></label><label class="ch"><input type="checkbox" name="s" value="IT"><span>IT</span></label><label class="ch"><input type="checkbox" name="s" value="Транспорт"><span>Транспорт</span></label><label class="ch"><input type="checkbox" name="s" value="Медицина и лаборатории"><span>Медицина и лаборатории</span></label><label class="ch"><input type="checkbox" name="s" value="Строительство и ремонт"><span>Строительство и ремонт</span></label><label class="ch"><input type="checkbox" name="s" value="Энергетика и электрика"><span>Энергетика и электрика</span></label><label class="ch"><input type="checkbox" name="s" value="Продукты питания"><span>Продукты питания</span></label><label class="ch"><input type="checkbox" name="s" value="Сельхоз и ветеринария"><span>Сельхоз и ветеринария</span></label><label class="ch"><input type="checkbox" name="s" value="Мероприятия"><span>Мероприятия</span></label><label class="ch"><input type="checkbox" name="s" value="Мебель"><span>Мебель</span></label><label class="ch"><input type="checkbox" name="s" value="Прочие товары"><span>Прочие товары</span></label><label class="ch"><input type="checkbox" name="s" value="Прочие услуги"><span>Прочие услуги</span></label></div></fieldset>
+<fieldset><legend>Области</legend><p class="hint">Ничего не выбрано — вся страна. Закупки республиканских заказчиков без области приходят всем.</p><div class="chips"><label class="ch"><input type="checkbox" name="r" value="KG05000000000"><span>Баткенская обл.</span></label><label class="ch"><input type="checkbox" name="r" value="KG11000000000"><span>Бишкек</span></label><label class="ch"><input type="checkbox" name="r" value="KG03000000000"><span>Джалал-Абадская обл.</span></label><label class="ch"><input type="checkbox" name="r" value="KG02000000000"><span>Иссык-Кульская обл.</span></label><label class="ch"><input type="checkbox" name="r" value="KG04000000000"><span>Нарынская обл.</span></label><label class="ch"><input type="checkbox" name="r" value="KG21000000000"><span>Ош</span></label><label class="ch"><input type="checkbox" name="r" value="KG06000000000"><span>Ошская обл.</span></label><label class="ch"><input type="checkbox" name="r" value="KG07000000000"><span>Таласская обл.</span></label><label class="ch"><input type="checkbox" name="r" value="KG08000000000"><span>Чуйская обл.</span></label></div></fieldset>
+<fieldset><legend>Сумма и слова</legend>
+<select name="min" aria-label="Минимальная сумма"><option value="0">Любая сумма</option><option value="100000">от 100 000 сом</option><option value="500000">от 500 000 сом</option><option value="1000000">от 1 млн сом</option><option value="5000000">от 5 млн сом</option><option value="20000000">от 20 млн сом</option></select>
+<p class="hint" style="margin-top:14px">Ключевые слова через запятую — необязательно. Например: <i>ноутбук, принтер</i> или <i>асфальт</i>.</p>
+<input type="text" name="kw" maxlength="200" placeholder="ключевые слова" aria-label="Ключевые слова"></fieldset>
+<fieldset><legend>Куда присылать</legend>
+<div class="way"><label class="ch"><input type="radio" name="ch" value="telegram" checked><span>Telegram</span></label>
+<label class="ch"><input type="radio" name="ch" value="email"><span>Электронная почта</span></label></div>
+<input type="email" name="email" placeholder="ваша@почта.kg" aria-label="Email" style="display:none">
+<input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+</fieldset>
+<button class="btn tg" type="submit" id="go" data-goatcounter-click="subscribe-submit">Подписаться</button>
+<div id="msg" role="status"></div>
+</form>
+<p class="note">Мы храним только выбранные настройки и адрес для отправки — больше ничего. В каждом письме и сообщении есть ссылка, чтобы отписаться.
+Данные о закупках берутся с zakupki.gov.kg и zakupki.okmot.kg; условия смотрите на официальном портале.</p>
+</div>
+<script>
+(function(){
+const API='https://tender-radar-help.rakhmatovulan3.workers.dev',f=document.getElementById('f'),msg=document.getElementById('msg'),go=document.getElementById('go'),
+email=f.querySelector('[name=email]');
+f.querySelectorAll('[name=ch]').forEach(r=>r.addEventListener('change',()=>{email.style.display=f.ch.value==='email'?'block':'none'}));
+function say(t,ok){msg.className=ok?'ok':'err';msg.innerHTML=t}
+f.addEventListener('submit',async e=>{e.preventDefault();
+ const v=n=>[...f.querySelectorAll('[name='+n+']:checked')].map(x=>x.value);
+ const data={sectors:v('s'),regions:v('r'),min:+f.min.value,keywords:f.kw.value,channel:f.ch.value,email:email.value.trim(),website:f.website.value};
+ if(data.channel==='email'&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(data.email)){say('Проверьте адрес почты.',false);return}
+ go.disabled=true;go.textContent='Отправляем…';
+ try{const r=await fetch(API+'/api/subscribe',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(data)});
+  const j=await r.json();
+  if(!j.ok){say(j.error||'Не получилось, попробуйте ещё раз.',false)}
+  else if(j.tg_link){say('Почти готово! Откройте бота и нажмите <b>Start</b> — подписка включится.<br><br><a class="btn tg" href="'+j.tg_link+'" target="_blank" rel="noopener">Открыть Telegram</a>',true);window.open(j.tg_link,'_blank')}
+  else{say('Мы отправили письмо на <b>'+data.email.replace(/</g,'')+'</b>. Откройте его и нажмите «Подтвердить» — без этого письма не придут. Не видите письмо — проверьте «Спам».',true)}
+ }catch(err){say('Нет связи с сервером, попробуйте через минуту.',false)}
+ go.disabled=false;go.textContent='Подписаться';});
+})();
+</script><script data-goatcounter="https://tender-radar.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>
